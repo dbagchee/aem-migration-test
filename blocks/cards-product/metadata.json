@@ -1,0 +1,38 @@
+{
+  "variantName": "cards-product",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-04-23T16:53:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.seagate.com/solutions/data/big-data/",
+    "originPage": "Seagate Big Data solutions page",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "product-showcase",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + title + description",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product recommendation sections",
+      "product comparison cards",
+      "hardware product showcases"
+    ],
+    "notSuitableFor": [
+      "text-only feature grids",
+      "logo grids"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/solutions/data/big-data/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-23T16:53:00.000Z"
+  }
+}

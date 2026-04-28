@@ -1,0 +1,38 @@
+{
+  "variantName": "cards-resource",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-04-23T16:53:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.seagate.com/solutions/data/big-data/",
+    "originPage": "Seagate Big Data solutions page",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "resource-cards",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "eyebrow + image + title + description",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "resource recommendation sections",
+      "blog article cards",
+      "report and whitepaper cards"
+    ],
+    "notSuitableFor": [
+      "product cards without eyebrow categories",
+      "logo-only grids"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/solutions/data/big-data/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-23T16:53:00.000Z"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "variantName": "cards-feature",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-04-23T16:53:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.seagate.com/solutions/data/big-data/",
+    "originPage": "Seagate Big Data solutions page",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "feature-grid",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "title + description",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "feature benefit grids",
+      "advantage/value proposition sections",
+      "text-only card layouts"
+    ],
+    "notSuitableFor": [
+      "cards with images",
+      "product cards with thumbnails"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/solutions/data/big-data/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-23T16:53:00.000Z"
+  }
+}

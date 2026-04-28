@@ -1,0 +1,38 @@
+{
+  "variantName": "hero-banner",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-04-23T16:53:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.seagate.com/solutions/data/big-data/",
+    "originPage": "Seagate Big Data solutions page",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "banner-hero",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "eyebrow + heading + paragraph + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "solution landing pages",
+      "product category pages",
+      "pages with full-width background image heroes"
+    ],
+    "notSuitableFor": [
+      "text-only hero sections",
+      "hero sections without background images"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/solutions/data/big-data/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-23T16:53:00.000Z"
+  }
+}

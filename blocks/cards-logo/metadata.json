@@ -1,0 +1,38 @@
+{
+  "variantName": "cards-logo",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-04-23T16:53:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.seagate.com/solutions/data/big-data/",
+    "originPage": "Seagate Big Data solutions page",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "partner-logos",
+    "imagePattern": "icon"
+  },
+  "contentPattern": {
+    "structure": "logo image + link",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "partner logo grids",
+      "client logo showcases",
+      "technology partner sections"
+    ],
+    "notSuitableFor": [
+      "detailed product cards",
+      "text-heavy card sections"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/solutions/data/big-data/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-23T16:53:00.000Z"
+  }
+}

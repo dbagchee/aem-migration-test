@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.seagate.com/solutions/data/big-data/",
+  "path": "solutions/data/big-data",
+  "timestamp": "2026-04-23T17:01:15.703Z",
+  "title": "Big Data Analytics Solutions | Seagate US",
+  "template": "solutions-data-page",
+  "blocks": [
+    "hero-banner",
+    "cards-feature",
+    "cards-product",
+    "cards-logo",
+    "cards-resource",
+    "columns-highlight"
+  ]
+}
